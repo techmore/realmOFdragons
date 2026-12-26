@@ -1,2 +1,2 @@
-evennia==5.0.1
+evennia==6.1.0
 setuptools>=82.0.1
